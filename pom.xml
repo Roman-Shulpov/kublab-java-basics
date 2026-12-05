@@ -1,0 +1,24 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>ru.kublab.java</groupId>
+  <artifactId>kublab-java-basics</artifactId>
+  <version>1.0.0</version>
+  <packaging>pom</packaging>
+  <properties><maven.compiler.release>21</maven.compiler.release><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding></properties>
+  <modules>
+    <module>lesson-01</module>
+    <module>lesson-02</module>
+    <module>lesson-03</module>
+    <module>lesson-04</module>
+    <module>lesson-05</module>
+    <module>lesson-06</module>
+    <module>lesson-07</module>
+    <module>lesson-08</module>
+    <module>lesson-09</module>
+    <module>lesson-10</module>
+    <module>lesson-11</module>
+    <module>lesson-12</module>
+    <module>lesson-13</module>
+    <module>project-101</module>
+  </modules>
+</project>
