@@ -1,0 +1,25 @@
+# KubLab · Основы Java
+
+1. Установи [IntelliJ IDEA](https://www.jetbrains.com/idea/download/) и [Git](https://git-scm.com/downloads). В IntelliJ IDEA открой Project Structure → Project SDK и установи JDK 21 через Download JDK.
+2. Нажми Fork на GitHub. В своей копии выбери Code → HTTPS. В IntelliJ IDEA открой Git → Clone или Clone Repository и вставь ссылку.
+3. Через File → Open открой папку выбранного урока отдельно. В каждом задании свои классы Main и TaskTests.
+4. Открой описание в README.md урока. Напиши решение в Main.java. Запусти его зелёной стрелкой у main. Для открытых проверок запусти TaskTests из той же папки. В терминале: javac -encoding UTF-8 Main.java TaskTests.java, затем java TaskTests.
+5. Открой соответствующий урок KubLab, загрузи Main.java и вставь выданный код в поле подтверждения. Срок действия кода — 30 минут.
+
+Локальные тесты показывают открытые примеры. Код выдаёт KubLab после серверной проверки. Ветки для отдельных уроков не нужны.
+
+## Уроки
+
+- [1. JDK и Hello World](lesson-01/README.md)
+- [2. Переменные. Примитивные типы данных.](lesson-02/README.md)
+- [3. Строки (String) в Java. Ссылочные типы данных.](lesson-03/README.md)
+- [4. Цикл while](lesson-04/README.md)
+- [5. Цикл for](lesson-05/README.md)
+- [6. Условный оператор if](lesson-06/README.md)
+- [7. Ввод данных. Класс Scanner.](lesson-07/README.md)
+- [8. Цикл do...while](lesson-08/README.md)
+- [9. Операторы break и continue](lesson-09/README.md)
+- [10. Оператор switch](lesson-10/README.md)
+- [11. Массивы в Java](lesson-11/README.md)
+- [12. Цикл for each, Массивы строк](lesson-12/README.md)
+- [13. Многомерные массивы](lesson-13/README.md)
