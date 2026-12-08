@@ -12,9 +12,16 @@ import java.util.concurrent.TimeUnit;
 
 public class TaskTests {
     public static void main(String[] args) throws Exception {
-        check("7 3", "2 1");
-        check("0 1", "0 0");
-        System.out.println("Открытые примеры пройдены.");
+        System.out.println("KubLab | Проверка задания");
+        System.out.println("1/2  Проверяем открытые примеры...");
+        try {
+            check("", "3\n1.5\ntrue");
+        } catch (AssertionError error) {
+            System.out.println(error.getMessage());
+            return;
+        }
+        System.out.println("2/2  Проверяем на сервере...");
+        System.out.println("Дождись окончания проверки. После успеха появится код зачёта.");
         try {
             submit();
         } catch (java.io.IOException error) {
