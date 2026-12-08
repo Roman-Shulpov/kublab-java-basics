@@ -15,7 +15,7 @@ public class TaskTests {
         System.out.println("KubLab | Проверка задания");
         System.out.println("1/2  Проверяем открытые примеры...");
         try {
-            check("", "BMX\n3");
+            check("", "RPG\n3");
         } catch (AssertionError error) {
             System.out.println(error.getMessage());
             return;
