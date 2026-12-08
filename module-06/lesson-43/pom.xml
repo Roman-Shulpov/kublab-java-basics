@@ -1,0 +1,5 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"><modelVersion>4.0.0</modelVersion>
+<parent><groupId>ru.kublab</groupId><artifactId>java-course</artifactId><version>1.0.0</version><relativePath>../../pom.xml</relativePath></parent>
+<artifactId>lesson-43</artifactId>
+<build><plugins><plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId><version>3.14.0</version></plugin></plugins></build>
+</project>
