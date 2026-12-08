@@ -36,13 +36,15 @@
 
 ## Тренировочный пример
 
-Прочитай имя из консоли. Слева Scanner — тип переменной input. Справа new создаёт инструмент для чтения. Префикс java.util. позволяет написать полное имя класса без строки import. System.in передаёт ему ввод с клавиатуры. nextLine() ждёт Enter и возвращает всю строку, вместе с пробелом в имени. Присваивание сохраняет её в name. В последней строке + соединяет два куска текста.
+Прочитай имя из консоли. [kublab-rich]<ol><li><code>import java.util.Scanner;</code> позволяет писать короткое имя <code>Scanner</code>. Импорт находится перед классом. Если в файле есть <code>package</code>, импорт пишется после него.</li><li><code>Scanner input = new Scanner(System.in);</code> создаёт сканер. Слева <code>Scanner</code> — тип, а <code>input</code> — имя переменной. Справа <code>new Scanner(...)</code> создаёт объект, а <code>System.in</code> указывает, откуда он читает: из стандартного ввода, который при запуске в IDEA поступает из консоли.</li><li><code>input.nextLine()</code> считывает всю строку, включая пробелы в имени. Введи имя и нажми <code>Enter</code>. Строка сохранится в <code>name</code>, а <code>println</code> напечатает результат.</li></ol>
 
 Попробуй пример отдельно. Если копируешь его в учебный Main.java, оставь существующую строку package.
 
+    import java.util.Scanner;
+
     public class Main {
         public static void main(String[] args) {
-            java.util.Scanner input = new java.util.Scanner(System.in);
+            Scanner input = new Scanner(System.in);
             String name = input.nextLine();
             System.out.println("Чай для " + name);
         }

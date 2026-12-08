@@ -38,13 +38,15 @@ Scanner отделяет токены пробелами, табуляцией �
 
 ## Тренировочный пример
 
-Прочитай число, затем имя. nextInt() читает число, оставляя конец строки непрочитанным. Первый nextLine() дочитывает эту строку. Второй забирает всё имя, в том числе пробел посередине.
+Прочитай число, затем имя. [kublab-rich]<p>Импорт и создание <code>Scanner</code> такие же, как в первом уроке. Здесь нужно прочитать два разных вида данных.</p><ol><li><code>nextInt()</code> читает целое число. После ввода <code>3</code> переход на следующую строку ещё остаётся во входе.</li><li>Первый <code>nextLine()</code> дочитывает остаток строки с числом. В этом примере остаток пустой, поэтому результат мы не сохраняем.</li><li>Второй <code>nextLine()</code> читает имя со следующей строки целиком, включая пробелы.</li></ol>
 
 Попробуй пример отдельно. Если копируешь его в учебный Main.java, оставь существующую строку package.
 
+    import java.util.Scanner;
+
     public class Main {
         public static void main(String[] args) {
-            var input = new java.util.Scanner(System.in);
+            Scanner input = new Scanner(System.in);
             int seat = input.nextInt();
             input.nextLine();
             String name = input.nextLine();
