@@ -11,3 +11,4 @@ jobs:
           java-version: '21'
       - run: mvn -B test
       - run: test "$(find . -name TaskTests.java | wc -l)" -eq 74
+      - run: python3 tests/check_console.py
