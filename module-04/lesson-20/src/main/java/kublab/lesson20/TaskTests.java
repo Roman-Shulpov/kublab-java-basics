@@ -13,18 +13,21 @@ public class TaskTests {
         System.out.println(COLOR ? "\033[" + color + "m" + message + "\033[0m" : message);
     }
     public static void main(String[] args) {
-        say("KubLab  /  Практика Java", "1;36");
+        say("KubLab | Java | Задание 20", "1;36");
         System.out.println("────────────────────────────────────────");
+        say("01  Локальная проверка", "1;36");
         try {
             Path source = locate();
             if (source == null) throw new IllegalStateException("Не найден Main.java. Открой корень учебного проекта.");
             say("[1/2] Открытый тест", "36");
             check("7", "7");
-            say("  Пройден", "32");
+            say("  OK · Тест пройден", "32");
             say("[2/2] Открытый тест", "36");
             check("0", "0");
-            say("  Пройден", "32");
-            say("Открытые тесты пройдены. Проверяем на сервере…", "36");
+            say("  OK · Тест пройден", "32");
+            System.out.println("────────────────────────────────────────");
+            say("02  Серверная проверка", "1;36");
+            say("Открытые тесты пройдены.", "32");
             System.out.println("Дождись окончания проверки. Код появится автоматически.");
             var request = HttpRequest.newBuilder(URI.create("https://kubteam.ru/KubLab/api/java/check/20"))
                 .timeout(Duration.ofSeconds(90)).header("Content-Type", "text/plain; charset=UTF-8")
@@ -36,9 +39,10 @@ public class TaskTests {
                 say("Зачёт пока не получен. " + code.substring(0, Math.min(1200, code.length())), "33");
                 System.exit(1);
             }
-            say("100%  Все проверки пройдены", "1;32");
+            say("03  Результат · 100%", "1;32");
             System.out.println("────────────────────────────────────────");
             say("КОД ЗАЧЁТА: " + code, "1;32");
+            System.out.println("────────────────────────────────────────");
             System.out.println("Вставь код в поле зачёта этого урока.");
         } catch (AssertionError | Exception error) {
             say("Проверка не пройдена: " + error.getMessage(), "31");
