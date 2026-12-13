@@ -19,8 +19,11 @@ public class TaskTests {
         try {
             Path source = locate();
             if (source == null) throw new IllegalStateException("Не найден Main.java. Открой корень учебного проекта.");
-            say("[1/1] Открытый тест", "36");
-            check("", "RPG\n3");
+            say("[1/2] Открытый тест", "36");
+            check("  Луна  ", "4");
+            say("  OK · Тест пройден", "32");
+            say("[2/2] Открытый тест", "36");
+            check("  Юг  ", "2");
             say("  OK · Тест пройден", "32");
             System.out.println("────────────────────────────────────────");
             say("02  Серверная проверка", "1;36");
